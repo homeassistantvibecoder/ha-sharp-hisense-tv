@@ -1,0 +1,7 @@
+{
+  "config": {
+    "step": { "user": { "title": "Sharp TV", "description": "The TV has to be on. Both addresses are on the TV on its Support page in Settings.", "data": { "name": "Name", "host": "IP address", "mac": "Wireless MAC" } } },
+    "error": { "cannot_connect": "The TV didn't answer. Is it on?", "bad_mac": "That isn't a MAC address (like AA:BB:CC:DD:EE:FF)." },
+    "abort": { "already_configured": "This TV is already set up.", "not_set_up": "This isn't a TV that was set up here." }
+  }
+}
